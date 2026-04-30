@@ -1,0 +1,8 @@
+Flask
+Flask-WTF
+Flask-SQLAlchemy
+Flask-Limiter
+python-dotenv
+gunicorn
+email-validator
+web: gunicorn app:app

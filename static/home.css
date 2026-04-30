@@ -1,0 +1,59 @@
+body{
+    background:linear-gradient(90deg,darkblue,darkgreen);
+    font-size:130%;
+    font-weight:bold;
+    padding:1em;
+    text-align:center;
+}
+
+h1{
+    color:red;
+    text-transform:uppercase;
+    text-decoration:underline;
+    text-align:center;
+    margin-top:1em;
+    margin-left:3em;
+    margin-right:3em;
+    margin-bottom:1em;
+}
+p{
+    text-indent:2em;
+    text-align:justify;
+    font-size:130%;
+    color:yellow;
+}
+table{
+    text-align:center;
+    margin:auto;
+    font-size:inherit;
+    border-style:double;
+    border-color:green;
+    background:linear-gradient(270deg,darkblue,darkgreen);
+}
+table tr td{
+    border-style:solid;
+    border-color:green;
+    color:yellow;
+    font-size:inherit;
+    text-align:center;
+}
+.entry{
+    background-color:grey;
+    color:black;
+    text-align:center;
+    font-size:125%;
+}
+.radio{
+    text-align:left;
+    text-transform:capitalize;
+}
+.button{
+    background:linear-gradient(90deg,rgb(100,255,255),rgb(200,155,100));
+    color:black;
+    font-size:130%;
+    border-style:solid;
+    border-radius:10px;
+    border-color:orange;
+    border-width:5px;
+    margin:0.2em;
+}

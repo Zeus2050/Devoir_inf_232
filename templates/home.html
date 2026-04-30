@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Enquete Sociale</title>
+        <link rel="stylesheet" href="{{url_for('static',filename='home.css')}}"/>
+    </head>
+    <body>
+        <h1>enquete sociale sur la distribution electrique au cameroun</h1>
+            {%with messages=get_flashed_messages()%}
+                {%if messages%}
+                    <ul class="flashed_message">
+                        {%for message in messages%}
+                            <li>{{message}}</li>
+                        {%endfor%}
+                    </ul>
+                {%endif%}
+            {%endwith%}
+        {%if not name %}
+            <p>
+                Bonjour tres chers utilisateurs . Merci d'accepter repondre a notre questionnaire . Il porte sur la distribution d'electricite au Cameroun et ses differentes repercusions sur la vie economique .
+            </p>
+            <form method="post">
+                {{form.hidden_tag()}}
+                {{form.trap}}
+                <table>
+                    <tr>
+                        <td>{{form.name.label}}</td><td>{{form.name}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.age.label}}</td><td>{{form.age}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.email.label}}</td><td>{{form.email}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.question1.label}}</td><td>{{form.question1}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.question2.label}}</td><td>{{form.question2}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.question3.label}}</td><td>{{form.question3}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.question4.label}}</td><td>{{form.question4}}</td>
+                    </tr>
+                    <tr>
+                        <td>{{form.question5.label}}</td><td>{{form.question5}}</td>
+                    </tr>
+                    <tr>
+                        <td colspan=2>{{form.submit}}</td>
+                    </tr>
+                </table>
+            </form>
+        {%else%}
+            <p>
+                Merci beaucoup tres cher utilisateur pour votre patience et votre serieux dans le remplissage de ce formulaire . Il nous permettra de porter vos preocupations a qui de droit et ainsi d'avancer un peu plus vers un cameroun emergent.
+            </p>
+        {%endif%}
+    </body>
+</html>
